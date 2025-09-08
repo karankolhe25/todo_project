@@ -20,7 +20,7 @@ input[type="text"]{
     outline: none;
     color: #333;
 }
-input[text="text"]::placeholder{
+input[type="text"]::placeholder{
     color: #888;
 }
 .list-cont{
@@ -51,4 +51,31 @@ margin-bottom: 10px;
 }
 .my-btn:focus{
     outline: none;
+}
+.app-title {
+    color: #00adb5;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+    letter-spacing: 9px;
+    font-size: 50px;
+    text-align: center;
+    word-break: break-word;
+}
+
+@media (max-width: 768px) {
+     .app-title {
+        font-size: 28px;
+        letter-spacing: 4px;
+        padding: 0 10px;}
+        
+    .label-cont h4 {
+        font-size: 1rem;
+    }
+
+    input[type="text"] {
+        width: 100%;
+    }
+
+    .w-75 {
+        width: 100% !important;
+    }
 }
